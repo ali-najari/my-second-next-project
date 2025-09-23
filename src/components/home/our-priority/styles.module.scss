@@ -161,7 +161,6 @@
     }
   }
 
-  // 📟 موبایل بزرگ / تبلت کوچک (481px–768px)
   @media (max-width: 768px) and (min-width: 481px) {
     .texts {
       flex-direction: column;
@@ -198,7 +197,7 @@
     }
   }
 
-  // 💻 تبلت / لپ‌تاپ کوچک (769px–1024px)
+  
   @media (max-width: 1024px) and (min-width: 769px) {
     .texts {
       flex-direction: column;
@@ -235,8 +234,7 @@
     }
   }
 
-  // 🖥 دسکتاپ (بالای 1024px)
-  @media (min-width: 1025px) {
+    @media (min-width: 1025px) {
     .pictures {
       grid-template-columns: repeat(4, 1fr);
       .pictureItem {
